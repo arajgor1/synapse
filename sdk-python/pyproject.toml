@@ -27,7 +27,7 @@ dependencies = [
     "jsonschema>=4.20",
     # python-ulid mints envelope msg_ids; needed by Envelope.make() even in
     # zero-infra mode. Pure Python, ~30KB, no transitive deps.
-    "python-ulid>=2.2,<4",
+    "python-ulid>=2.2,<5",
 ]
 
 [project.scripts]
